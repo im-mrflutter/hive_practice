@@ -1,0 +1,18 @@
+name: first_hive_projeckt
+description: A sample command-line application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.10.6
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.9.0
+  hive: ^2.2.3
+
+dev_dependencies:
+  hive_generator: 
+  build_runner:
+  lints: ^6.0.0
+  test: ^1.25.6
