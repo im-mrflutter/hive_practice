@@ -74,7 +74,7 @@ void main(List<String> arguments) async {
   // await clearPlanData();
 }
 
-//model 1
+//model 1 - each instance of student has a unique id
 Future<void> saveData(Student s) async {
   var testBox = await Hive.openBox(studentsBox);
   await testBox.add(s);
@@ -119,7 +119,8 @@ Future<void> clearData() async {
 }
 //model1
 
-// model2
+// model2 - all instances of plans are saved as a list of Plan objects
+
 Future<void> savePlan(List<Plan> planList) async {
   var planbox = await Hive.openBox(planBox);
   await planbox.put("planList", planList);
